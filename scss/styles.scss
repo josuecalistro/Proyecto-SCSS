@@ -1,7 +1,6 @@
 @use "variables";
+@use "mixins";
 
-
-// Estilos generales
 
 body {
 
@@ -9,27 +8,35 @@ body {
 
     padding: variables.$espaciado-base;
 
+
+    h1 {
+
+        color: variables.$color-primario;
+
+        text-align: center;
+
+    }
+
 }
 
 
-// Botón
 
 .button {
 
-    background-color: variables.$color-primario;
+    @include mixins.boton-estilo(
+        variables.$color-primario
+    );
 
-    color: white;
 
-    padding: variables.$espaciado-base;
+    &:hover {
 
-    border: none;
+        background-color: variables.$color-secundario;
 
-    border-radius: 8px;
+    }
 
 }
 
 
-// Alerta
 
 .alert {
 
@@ -41,19 +48,34 @@ body {
 
     margin-top: variables.$espaciado-base;
 
-    border-radius: 8px;
+
+    strong {
+
+        font-weight: bold;
+
+    }
 
 }
+
+
+
 .card {
 
     background-color: variables.$color-secundario;
 
-    color: white;
-
     padding: variables.$espaciado-base;
 
-    font-family: variables.$fuente-base;
+    margin-top: variables.$espaciado-base;
 
     border-radius: 8px;
+
+
+    .title {
+
+        font-size: 20px;
+
+        color: white;
+
+    }
 
 }

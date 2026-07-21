@@ -1,0 +1,12 @@
+{
+  "name": "t1-proyecto-sass",
+  "version": "1.0.0",
+  "description": "Proyecto práctico de SASS con variables, nesting y mixins",
+  "scripts": {
+    "sass": "sass scss/styles.scss css/styles.css",
+    "watch": "sass --watch scss/styles.scss css/styles.css"
+  },
+  "devDependencies": {
+    "sass": "^1.101.3"
+  }
+}
