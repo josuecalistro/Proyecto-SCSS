@@ -1,0 +1,59 @@
+@use "variables";
+
+
+// Estilos generales
+
+body {
+
+    font-family: variables.$fuente-base;
+
+    padding: variables.$espaciado-base;
+
+}
+
+
+// Botón
+
+.button {
+
+    background-color: variables.$color-primario;
+
+    color: white;
+
+    padding: variables.$espaciado-base;
+
+    border: none;
+
+    border-radius: 8px;
+
+}
+
+
+// Alerta
+
+.alert {
+
+    background-color: variables.$color-alerta;
+
+    color: white;
+
+    padding: variables.$espaciado-base;
+
+    margin-top: variables.$espaciado-base;
+
+    border-radius: 8px;
+
+}
+.card {
+
+    background-color: variables.$color-secundario;
+
+    color: white;
+
+    padding: variables.$espaciado-base;
+
+    font-family: variables.$fuente-base;
+
+    border-radius: 8px;
+
+}
